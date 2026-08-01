@@ -11,6 +11,8 @@ func SetupRoutes(r *gin.Engine) {
 	api := r.Group("/api")
 
 	{
+		api.POST("/verify-pin", controllers.VerifyPin)
+
 		api.GET("/finance", controllers.GetFinance)
 
 		api.GET("/finance/:id", controllers.GetFinanceByID)
